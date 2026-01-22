@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certifications - Priyanga B</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #e0c3fc, #f5e6ff);
+    min-height:100vh;
+    color:#333;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+    position:fixed;
+    top:20px;
+    right:30px;
+    background:rgba(255,255,255,0.95);
+    padding:15px 25px;
+    border-radius:14px;
+    display:flex;
+    gap:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    z-index:1000;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#6c63ff;
+    font-weight:bold;
+}
+.navbar a:hover{
+    color:#ff6ec7;
+}
+
+/* ===== Certification Section ===== */
+.certifications{
+    padding:140px 80px 80px;
+}
+
+.certifications h1{
+    font-size:44px;
+    color:#6c63ff;
+    margin-bottom:50px;
+}
+
+/* Certificate Card */
+.cert-card{
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 20px 45px rgba(0,0,0,0.15);
+    margin-bottom:35px;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Decorative Shape */
+.cert-card::before{
+    content:'';
+    position:absolute;
+    width:140px;
+    height:140px;
+    background:linear-gradient(135deg,#6c63ff,#ff6ec7);
+    border-radius:50%;
+    top:-50px;
+    right:-50px;
+    opacity:0.15;
+}
+
+.cert-card h2{
+    font-size:28px;
+    color:#6c63ff;
+    margin-bottom:18px;
+}
+
+.cert-about{
+    font-size:18px;
+    color:#555;
+    line-height:1.7;
+    margin-bottom:14px;
+}
+
+/* View Certificate Button */
+.view-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 32px;
+    background:linear-gradient(135deg,#6c63ff,#ff6ec7);
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:bold;
+    border-radius:30px;
+    box-shadow:0 10px 25px rgba(108,99,255,0.4);
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+
+.view-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 15px 35px rgba(255,110,199,0.5);
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .certifications{
+        padding:160px 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="profile.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certification.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- Certification Section -->
+<section class="certifications">
+    <h1>Certifications</h1>
+
+    <!-- Certificate 1 -->
+    <div class="cert-card">
+        <h2>AR / VR Workshop – KPR Institute</h2>
+
+        <p class="cert-about">
+            A hands-on workshop introducing the fundamentals of Augmented Reality (AR) and Virtual Reality (VR) technologies.
+        </p>
+
+        <p class="cert-about">
+            I learned basic AR/VR concepts, real-world applications, and how immersive technologies are used in modern industries.
+        </p>
+
+        <a href="kpr.PNG" target="_blank" class="view-btn">
+            View Certificate
+        </a>
+    </div>
+
+    <!-- Certificate 2 -->
+    <div class="cert-card">
+        <h2>Slidescape Workshop – Bannari Amman Institute</h2>
+
+        <p class="cert-about">
+            This workshop focused on creating impactful and professional presentations using modern design techniques.
+        </p>
+
+        <p class="cert-about">
+            I learned effective slide design, visual storytelling, and presentation skills for clear communication.
+        </p>
+
+        <a href="ban.PNG" target="_blank" class="view-btn">
+            View Certificate
+        </a>
+    </div>
+
+</section>
+
+</body>
+</html>

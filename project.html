@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects - Priyanga B</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #e0c3fc, #f5e6ff);
+    min-height:100vh;
+    color:#333;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+    position:fixed;
+    top:20px;
+    right:30px;
+    background:rgba(255,255,255,0.95);
+    padding:15px 25px;
+    border-radius:12px;
+    display:flex;
+    gap:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#6c63ff;
+    font-weight:bold;
+}
+.navbar a:hover{
+    color:#ff6ec7;
+}
+
+/* ===== Projects Section ===== */
+.projects{
+    padding:120px 80px;
+}
+
+.projects h1{
+    font-size:42px;
+    color:#6c63ff;
+    margin-bottom:50px;
+}
+
+/* Project Card */
+.project-card{
+    background:rgba(255,255,255,0.92);
+    padding:40px;
+    border-radius:30px 80px 30px 80px; /* unique shape */
+    box-shadow:0 20px 40px rgba(0,0,0,0.12);
+    margin-bottom:40px;
+    position:relative;
+}
+
+/* Decorative shape */
+.project-card::after{
+    content:'';
+    position:absolute;
+    width:120px;
+    height:120px;
+    background:linear-gradient(135deg,#6c63ff,#ff6ec7);
+    border-radius:50%;
+    opacity:0.15;
+    bottom:-40px;
+    right:-40px;
+}
+
+.project-card h2{
+    font-size:28px;
+    color:#6c63ff;
+    margin-bottom:10px;
+}
+
+.project-card .duration{
+    font-size:15px;
+    font-weight:bold;
+    color:#777;
+    margin-bottom:15px;
+}
+
+.project-card p{
+    font-size:18px;
+    line-height:1.7;
+    color:#444;
+}
+
+.tech{
+    margin-top:18px;
+    font-weight:bold;
+    color:#555;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .projects{
+        padding:150px 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="profile.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- Projects Section -->
+<section class="projects">
+    <h1>Academic Projects</h1>
+
+    <!-- OOAD Project -->
+    <div class="project-card">
+        <h2>Vehicle Tracking System (OOAD)</h2>
+        <div class="duration">Jan 2025 – May 2025 | Individual Project</div>
+        <p>
+            Designed and developed a Vehicle Tracking System using Object-Oriented
+            Analysis and Design principles. The system enables real-time vehicle
+            location tracking using GPS coordinates and provides access to different
+            users such as driver, customer, and manager for monitoring vehicle movement.
+        </p>
+        <div class="tech">
+            Technologies Used: HTML, CSS, JavaScript, PHP, MySQL, GPS
+        </div>
+    </div>
+
+    <!-- Java Project -->
+    <div class="project-card">
+        <h2>Helpdesk Management System (Java)</h2>
+        <div class="duration">July 2024 – Dec 2024 | Individual Project</div>
+        <p>
+            Developed a Helpdesk Management System using Java to manage user complaints
+            efficiently. The system supports ticket creation, status tracking, and
+            communication between users and administrators to improve issue resolution
+            workflow.
+        </p>
+        <div class="tech">
+            Technologies Used: Java
+        </div>
+    </div>
+
+    <!-- DBMS Project -->
+    <div class="project-card">
+        <h2>Employee Attendance & Leave Management System (DBMS)</h2>
+        <div class="duration">Jan 2025 – May 2025 | Individual Project</div>
+        <p>
+            Designed and implemented a database-driven system to track employee
+            attendance and manage leave requests. SQL queries were used for efficient
+            data storage, retrieval, reporting, and leave status management.
+        </p>
+        <div class="tech">
+            Technologies Used: DBMS, SQL, XAMPP
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | Priyanga B</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #e0c3fc, #f6e6ff);
+    min-height:100vh;
+    color:#333;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+    position:fixed;
+    top:20px;
+    right:30px;
+    background:rgba(255,255,255,0.95);
+    padding:15px 25px;
+    border-radius:12px;
+    display:flex;
+    gap:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#6c63ff;
+    font-weight:bold;
+}
+.navbar a:hover{
+    color:#ff6ec7;
+}
+
+/* ===== Page Container ===== */
+.container{
+    padding:120px 80px 60px;
+}
+
+/* ===== Section Title ===== */
+.section-title{
+    font-size:42px;
+    color:#6c63ff;
+    margin-bottom:35px;
+}
+
+/* ===== Education Cards ===== */
+.edu-card{
+    background:rgba(255,255,255,0.9);
+    padding:30px 35px;
+    border-radius:22px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.1);
+    margin-bottom:25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.edu-left h2{
+    font-size:26px;
+}
+.edu-left p{
+    font-size:17px;
+    margin-top:6px;
+    color:#555;
+}
+
+.edu-right{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#6c63ff,#ff6ec7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    box-shadow:0 12px 25px rgba(108,99,255,0.4);
+}
+
+/* ===== Area of Interest (Unique Shape) ===== */
+.interest-section{
+    margin:70px 0;
+}
+
+.interest-shape{
+    background:linear-gradient(135deg,#6c63ff,#ff6ec7);
+    color:white;
+    padding:40px 45px;
+    width:75%;
+    border-radius:60% 40% 55% 45% / 45% 55% 45% 55%;
+    box-shadow:0 20px 40px rgba(108,99,255,0.45);
+}
+
+.interest-shape h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.interest-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.interest-item{
+    background:rgba(255,255,255,0.2);
+    padding:10px 18px;
+    border-radius:20px;
+    font-size:16px;
+}
+
+/* ===== Internship Section ===== */
+.internship{
+    margin-top:60px;
+}
+
+.intern-card{
+    background:rgba(255,255,255,0.92);
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.12);
+    max-width:650px;
+}
+
+.intern-card h3{
+    font-size:26px;
+    color:#6c63ff;
+    margin-bottom:12px;
+}
+
+.intern-card p{
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+/* Certificate Button */
+.cert-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:linear-gradient(135deg,#6c63ff,#ff6ec7);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    border-radius:30px;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(108,99,255,0.4);
+    transition:0.3s;
+}
+
+.cert-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 15px 35px rgba(255,110,199,0.5);
+}
+
+/* ===== Responsive ===== */
+@media(max-width:900px){
+    .container{
+        padding:150px 25px;
+    }
+
+    .edu-card{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .interest-shape{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="profile.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="project.html">Project</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact Me</a>
+</nav>
+
+<div class="container">
+
+    <!-- Education -->
+    <h1 class="section-title">Education</h1>
+
+    <div class="edu-card">
+        <div class="edu-left">
+            <h2>B.E – Computer Science Engineering</h2>
+            <p>M Kumarasamy College of Engineering</p>
+            <p>2023 – 2027</p>
+        </div>
+        <div class="edu-right">7.4</div>
+    </div>
+
+    <div class="edu-card">
+        <div class="edu-left">
+            <h2>Higher Secondary (HSC)</h2>
+            <p>Kurinji Higher Secondary School</p>
+            <p>2022 – 2023</p>
+        </div>
+        <div class="edu-right">91%</div>
+    </div>
+
+    <div class="edu-card">
+        <div class="edu-left">
+            <h2>SSLC</h2>
+            <p>Kurinji Matriculation School</p>
+            <p>2020 – 2021</p>
+        </div>
+        <div class="edu-right">Pass</div>
+    </div>
+
+    <!-- Area of Interest -->
+    <div class="interest-section">
+        <div class="interest-shape">
+            <h2>Area of Interest</h2>
+            <div class="interest-list">
+                <div class="interest-item">Web Development</div>
+                <div class="interest-item">UI / UX Design</div>
+                <div class="interest-item">Frontend Development</div>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Internship -->
+    <div class="internship">
+        <h1 class="section-title">Internship</h1>
+
+        <div class="intern-card">
+            <h3>Tamil Nadu Newsprint and Papers Limited (TNPL)</h3>
+            <p><strong>Role:</strong> Training</p>
+            <p><strong>Duration:</strong> 15 Days</p>
+
+            <!-- Certificate -->
+            <a href="tnpl_internship_certificate.jpg" target="_blank" class="cert-btn">
+                View Certificate
+            </a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRIYANGA B - Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #e0c3fc, #e5d4e9);
+    color:#333;
+    line-height:1.6;
+    min-height:100vh;
+}
+
+/* ===== Navigation ===== */
+nav{
+    position:fixed;
+    top:0;
+    right:0;
+    background: rgba(255,255,255,0.95);
+    padding:15px 25px;
+    border-bottom-left-radius:10px;
+    display:flex;
+    gap:15px;
+    font-weight:bold;
+    z-index:1000;
+}
+
+nav a{
+    color:#9b45a3;
+    text-decoration:none;
+}
+nav a:hover{
+    color:#ff6ec7;
+}
+
+/* ===== Profile Section ===== */
+#profile-section{
+    display:flex;
+    gap:60px;
+    padding:120px 60px 50px;
+    align-items:flex-start;
+}
+
+/* 🔹 PHOTO MADE LARGER HERE */
+#profile-section img{
+    width:320px;
+    height:380px;
+    border-radius:50% 0 0 50%;
+    border:6px solid rgba(108,99,255,0.5);
+    box-shadow:0 20px 40px rgba(108,99,255,0.35);
+    object-fit:cover;
+    flex-shrink:0;
+}
+
+/* Right Content */
+.profile-right{
+    max-width:750px;
+}
+
+.profile-right h2{
+    font-size:44px;
+    color:#6c63ff;
+    margin-bottom:20px;
+}
+
+/* Objective */
+.objective{
+    font-size:20px;
+    background: rgba(255,255,255,0.25);
+    border-left:6px solid #6c63ff;
+    padding:25px 30px;
+    border-radius:15px;
+    box-shadow:0 15px 25px rgba(0,0,0,0.08);
+    margin-bottom:40px;
+}
+
+/* Stats */
+.stats{
+    display:flex;
+    gap:30px;
+}
+
+.stat-box{
+    flex:1;
+    background: rgba(255,255,255,0.85);
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.stat-box h3{
+    font-size:38px;
+    color:#6c63ff;
+}
+
+.stat-box p{
+    font-size:18px;
+    font-weight:bold;
+    color:#555;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:900px){
+    #profile-section{
+        flex-direction:column;
+        text-align:center;
+        padding-top:150px;
+    }
+
+    #profile-section img{
+        width:280px;
+        height:330px;
+        margin:0 auto 20px;
+    }
+
+    .stats{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">About Me</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- Profile Section -->
+<section id="profile-section">
+
+    <!-- Photo -->
+    <img src="photo.jpg" alt="My Photo">
+
+    <!-- Right Content -->
+    <div class="profile-right">
+        <h2>PRIYANGA B</h2>
+
+        <div class="objective">
+            <strong>Profile Objective:</strong><br>
+            I am a passionate Web Developer and UI/UX Designer with a strong focus on
+            creating responsive, modern, and user-friendly applications.
+            I continuously learn new technologies and aim to contribute to innovative projects.
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-box">
+                <h3>3</h3>
+                <p>Completed Projects</p>
+            </div>
+            <div class="stat-box">
+                <h3>2</h3>
+                <p>Certificates</p>
+            </div>
+            <div class="stat-box">
+                <h3>1</h3>
+                <p>Internships</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>
